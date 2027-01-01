@@ -36,4 +36,12 @@
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/Manjunathreddy22/Leetcode/tree/master/0053-maximum-subarray) |
+## Binary Search
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Manjunathreddy22/Leetcode/tree/master/0278-first-bad-version) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Manjunathreddy22/Leetcode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
