@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Manjunathreddy22/Leetcode/tree/master/0001-two-sum) |
+| [0053-maximum-subarray](https://github.com/Manjunathreddy22/Leetcode/tree/master/0053-maximum-subarray) |
 ## Hash Table
 |  |
 | ------- |
@@ -27,4 +28,12 @@
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/Manjunathreddy22/Leetcode/tree/master/1791-find-center-of-star-graph) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/Manjunathreddy22/Leetcode/tree/master/0053-maximum-subarray) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/Manjunathreddy22/Leetcode/tree/master/0053-maximum-subarray) |
 <!---LeetCode Topics End-->
